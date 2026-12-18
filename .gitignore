@@ -1,0 +1,9 @@
+# study-notes (felix-lei8) local ignores
+.obsidian/workspace.json
+.DS_Store
+*.bak
+*.swo
+.cache/
+.direnv/
+build/
+*.swp
